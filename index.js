@@ -48,6 +48,35 @@ app.get("/recipes", async (req, res) => {
   }
 });
 
+app.get("/recipe/:id", async (req, res) => {
+  try {
+    const apiKey = process.env.SPOONACULAR_API_KEY;
+
+    if (!apiKey) {
+      return res.status(500).json({
+        error: "API-Schlüssel fehlt."
+      });
+    }
+
+    const response = await fetch(
+      `https://api.spoonacular.com/recipes/${req.params.id}/information?includeNutrition=true&apiKey=${apiKey}`
+    );
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      return res.status(response.status).json({
+        error: "Rezeptdetails konnten nicht geladen werden."
+      });
+    }
+
+    res.json(data);
+  } catch (error) {
+    res.status(500).json({
+      error: "Serverfehler."
+    });
+  }
+});^
 const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, "0.0.0.0", () => {
