@@ -270,6 +270,78 @@ const germanRecipes = [
     instructions: ["Milch mit Salz erhitzen.", "Reis einrühren.", "Bei niedriger Hitze unter Rühren garen.", "Zucker hinzufügen.", "Mit Zimt servieren."]
   }
 
+  ,
+  {
+    id: 21,
+    title: "Sauerbraten",
+    category: "Hauptgericht",
+    ingredients: ["800 g Rinderbraten", "2 Möhren", "1 Zwiebel", "500 ml Gemüsebrühe", "100 ml Essig", "2 Lorbeerblätter"],
+    instructions: ["Fleisch nach Wunsch vorher in einer Essig-Gewürz-Marinade ziehen lassen.", "Gemüse schneiden.", "Fleisch rundherum anbraten.", "Gemüse und Brühe hinzufügen.", "Zugedeckt schmoren, bis das Fleisch zart ist."]
+  },
+  {
+    id: 22,
+    title: "Zwiebelkuchen",
+    category: "Hauptgericht",
+    ingredients: ["1 runder Hefeteig", "500 g Zwiebeln", "150 g Schmand", "2 Eier", "100 g Speckwürfel", "Salz und Pfeffer"],
+    instructions: ["Teig in eine Form legen.", "Zwiebeln schneiden und weich dünsten.", "Schmand und Eier verrühren.", "Zwiebeln und Speck auf dem Teig verteilen.", "Guss darübergeben und backen."]
+  },
+  {
+    id: 23,
+    title: "Schupfnudeln mit Sauerkraut",
+    category: "Hauptgericht",
+    ingredients: ["500 g Schupfnudeln", "400 g Sauerkraut", "1 Zwiebel", "1 EL Butter", "Pfeffer"],
+    instructions: ["Zwiebel würfeln.", "Butter erhitzen und Zwiebel anbraten.", "Sauerkraut hinzufügen und erwärmen.", "Schupfnudeln separat goldbraun braten.", "Alles zusammen servieren."]
+  },
+  {
+    id: 24,
+    title: "Bayerischer Kartoffelsalat",
+    category: "Salat",
+    ingredients: ["800 g Kartoffeln", "1 Zwiebel", "200 ml Gemüsebrühe", "3 EL Essig", "3 EL Öl", "Senf"],
+    instructions: ["Kartoffeln kochen und in Scheiben schneiden.", "Zwiebel fein würfeln.", "Brühe mit Essig und Senf verrühren.", "Über die Kartoffeln geben.", "Öl hinzufügen und ziehen lassen."]
+  },
+  {
+    id: 25,
+    title: "Spinatknödel",
+    category: "Hauptgericht",
+    ingredients: ["300 g Blattspinat", "250 g Knödelbrot", "150 ml Milch", "2 Eier", "50 g geriebener Käse"],
+    instructions: ["Spinat auftauen und ausdrücken.", "Knödelbrot mit Milch einweichen.", "Spinat, Eier und Käse hinzufügen.", "Knödel formen.", "In siedendem Salzwasser gar ziehen lassen."]
+  },
+  {
+    id: 26,
+    title: "Eier in Senfsoße",
+    category: "Hauptgericht",
+    ingredients: ["6 Eier", "30 g Butter", "30 g Mehl", "400 ml Milch", "2 EL Senf", "Salz"],
+    instructions: ["Eier hart kochen.", "Butter schmelzen.", "Mehl einrühren.", "Milch nach und nach hinzufügen.", "Senf einrühren und mit den Eiern servieren."]
+  },
+  {
+    id: 27,
+    title: "Rote-Bete-Suppe",
+    category: "Suppe und Eintopf",
+    ingredients: ["500 g Rote Bete", "2 Kartoffeln", "1 Möhre", "1 Zwiebel", "1 Liter Gemüsebrühe"],
+    instructions: ["Gemüse schälen und würfeln.", "Zwiebel anschwitzen.", "Restliches Gemüse hinzufügen.", "Mit Brühe aufgießen und weich kochen.", "Nach Wunsch pürieren."]
+  },
+  {
+    id: 28,
+    title: "Berliner Pfannkuchen",
+    category: "Dessert",
+    ingredients: ["500 g Mehl", "250 ml Milch", "1 Päckchen Trockenhefe", "60 g Zucker", "2 Eier", "Konfitüre"],
+    instructions: ["Hefe mit Milch und Zucker verrühren.", "Mehl und Eier hinzufügen.", "Teig gehen lassen.", "Teigstücke formen und backen.", "Mit Konfitüre füllen."]
+  },
+  {
+    id: 29,
+    title: "Bienenstich",
+    category: "Kuchen",
+    ingredients: ["300 g Mehl", "150 ml Milch", "1 Päckchen Trockenhefe", "80 g Zucker", "100 g Butter", "100 g gehobelte Mandeln", "Vanillepudding"],
+    instructions: ["Hefeteig herstellen und gehen lassen.", "Auf einem Blech verteilen.", "Mandeln mit Butter und Zucker erhitzen.", "Mandelmasse auf dem Teig verteilen.", "Backen, abkühlen lassen und mit Pudding füllen."]
+  },
+  {
+    id: 30,
+    title: "Rote Grütze",
+    category: "Dessert",
+    ingredients: ["300 g Erdbeeren", "200 g Himbeeren", "200 g Kirschen", "400 ml Fruchtsaft", "2 EL Speisestärke", "Zucker"],
+    instructions: ["Obst waschen und vorbereiten.", "Saft erhitzen.", "Speisestärke mit etwas kaltem Saft anrühren.", "In den heißen Saft geben und eindicken lassen.", "Obst unterheben und abkühlen lassen."]
+  }
+
 ];
 
 module.exports = germanRecipes;
