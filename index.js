@@ -1,6 +1,7 @@
 
 const express = require("express");
 const cors = require("cors");
+const germanRecipes = require("./recipes");
 
 const app = express();
 
@@ -10,8 +11,48 @@ app.get("/", (req, res) => {
   res.send("Sophals Food Tracker läuft! ♡");
 });
 
+// Deutsche Rezeptsuche
+app.get("/german-recipes", (req, res) => {
+  try {
+    const query = req.query.query;
 
-// Rezeptsuche
+    if (!query || !query.trim()) {
+      return res.status(400).json({
+        error: "Bitte einen Suchbegriff eingeben."
+      });
+    }
+
+    const searchTerm = query.trim().toLocaleLowerCase("de");
+
+    const results = germanRecipes
+      .filter(recipe => {
+        const titleMatches = recipe.title
+          .toLocaleLowerCase("de")
+          .includes(searchTerm);
+
+        const ingredientMatches = recipe.ingredients.some(
+          ingredient =>
+            ingredient.toLocaleLowerCase("de").includes(searchTerm)
+        );
+
+        return titleMatches || ingredientMatches;
+      })
+      .map(recipe => ({
+        ...recipe,
+        source: "german"
+      }));
+
+    res.json({ results });
+
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({
+      error: "Deutsche Rezeptsuche fehlgeschlagen."
+    });
+  }
+});
+
+// Spoonacular-Rezeptsuche
 app.get("/recipes", async (req, res) => {
   try {
     const query = req.query.query;
@@ -52,19 +93,21 @@ app.get("/recipes", async (req, res) => {
       id: recipe.id,
       title: recipe.title,
       image: recipe.image,
-      sourceUrl: recipe.sourceUrl
+      sourceUrl: recipe.sourceUrl,
+      source: "spoonacular"
     }));
 
     res.json({ results });
 
   } catch (error) {
+    console.error(error);
     res.status(500).json({
       error: "Serverfehler."
     });
   }
 });
 
-// Rezeptdetails
+// Spoonacular-Rezeptdetails
 app.get("/recipe/:id", async (req, res) => {
   try {
     const apiKey = process.env.SPOONACULAR_API_KEY;
@@ -88,7 +131,9 @@ app.get("/recipe/:id", async (req, res) => {
     }
 
     res.json(data);
+
   } catch (error) {
+    console.error(error);
     res.status(500).json({
       error: "Serverfehler."
     });
