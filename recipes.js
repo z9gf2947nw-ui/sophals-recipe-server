@@ -1063,6 +1063,982 @@ const germanRecipes = [
     "Etwa 30 bis 35 Minuten backen und abkühlen lassen."
   ]
 }
+  ,
+{
+  id: 61,
+  title: "Frikadellen mit Kartoffelpüree",
+  category: "Hauptgericht",
+  ingredients: [
+    "500 g gemischtes Hackfleisch",
+    "1 Zwiebel",
+    "1 Ei",
+    "1 altbackenes Brötchen",
+    "100 ml Milch",
+    "Salz und Pfeffer",
+    "1 TL Senf",
+    "2 EL Öl",
+    "800 g Kartoffeln",
+    "150 ml Milch für das Püree",
+    "30 g Butter"
+  ],
+  instructions: [
+    "Brötchen in Milch einweichen und anschließend ausdrücken.",
+    "Zwiebel fein würfeln.",
+    "Hackfleisch mit Brötchen, Zwiebel, Ei, Senf, Salz und Pfeffer vermengen.",
+    "Frikadellen formen und in einer Pfanne mit Öl rundherum braten, bis sie vollständig durchgegart sind.",
+    "Kartoffeln schälen, würfeln und weich kochen.",
+    "Abgießen und mit Milch und Butter zerstampfen.",
+    "Frikadellen mit Kartoffelpüree servieren."
+  ]
+},
+{
+  id: 62,
+  title: "Hähnchengeschnetzeltes mit Reis",
+  category: "Hauptgericht",
+  ingredients: [
+    "400 g Hähnchenbrust",
+    "200 g Reis",
+    "200 g Champignons",
+    "1 Zwiebel",
+    "200 ml Sahne",
+    "150 ml Gemüsebrühe",
+    "1 EL Öl",
+    "Salz und Pfeffer",
+    "1 TL Paprikapulver"
+  ],
+  instructions: [
+    "Reis nach Packungsanleitung kochen.",
+    "Hähnchenbrust in Streifen schneiden.",
+    "Champignons putzen und in Scheiben schneiden.",
+    "Öl in einer Pfanne erhitzen und das Hähnchen vollständig durchbraten.",
+    "Zwiebel und Champignons dazugeben und anbraten.",
+    "Gemüsebrühe und Sahne angießen.",
+    "Einige Minuten köcheln lassen und würzen.",
+    "Mit Reis servieren."
+  ]
+},
+{
+  id: 63,
+  title: "Zucchinipuffer mit Kräuterquark",
+  category: "Hauptgericht",
+  ingredients: [
+    "2 Zucchini",
+    "2 Eier",
+    "100 g Mehl",
+    "50 g geriebener Käse",
+    "Salz und Pfeffer",
+    "2 EL Öl",
+    "250 g Quark",
+    "2 EL Naturjoghurt",
+    "Schnittlauch"
+  ],
+  instructions: [
+    "Zucchini grob raspeln und etwas ausdrücken.",
+    "Mit Eiern, Mehl, Käse, Salz und Pfeffer vermischen.",
+    "Quark mit Joghurt und Schnittlauch verrühren.",
+    "Öl in einer Pfanne erhitzen.",
+   "Kleine Puffer formen und von beiden Seiten goldbraun braten, bis sie durchgegart sind.",
+    "Mit Kräuterquark servieren."
+  ]
+},
+{
+  id: 64,
+  title: "Weiße-Bohnen-Eintopf",
+  category: "Suppe und Eintopf",
+  ingredients: [
+    "2 Dosen weiße Bohnen",
+    "3 Kartoffeln",
+    "2 Karotten",
+    "1 Stange Lauch",
+    "1 Zwiebel",
+    "900 ml Gemüsebrühe",
+    "1 EL Tomatenmark",
+    "1 EL Öl",
+    "Salz und Pfeffer",
+    "Majoran"
+  ],
+  instructions: [
+    "Kartoffeln und Karotten schälen und würfeln.",
+    "Lauch waschen und in Ringe schneiden.",
+    "Zwiebel klein schneiden und in Öl glasig dünsten.",
+    "Tomatenmark einrühren.",
+    "Gemüse und Gemüsebrühe dazugeben.",
+    "Etwa 20 Minuten köcheln lassen, bis das Gemüse weich ist.",
+    "Bohnen abspülen, dazugeben und weitere 5 Minuten erhitzen.",
+    "Mit Salz, Pfeffer und Majoran abschmecken."
+  ]
+},
+{
+  id: 65,
+  title: "Kürbissuppe mit Kartoffeln",
+  category: "Suppe und Eintopf",
+  ingredients: [
+    "700 g Hokkaidokürbis",
+    "2 Kartoffeln",
+    "1 Zwiebel",
+    "800 ml Gemüsebrühe",
+    "100 ml Sahne",
+    "1 EL Öl",
+    "Salz und Pfeffer",
+    "Muskat"
+  ],
+  instructions: [
+    "Kürbis waschen, Kerne entfernen und das Fruchtfleisch würfeln.",
+    "Kartoffeln schälen und würfeln.",
+    "Zwiebel klein schneiden und in Öl glasig dünsten.",
+    "Kürbis und Kartoffeln dazugeben.",
+    "Gemüsebrühe angießen und etwa 20 Minuten köcheln lassen.",
+    "Alles fein pürieren.",
+    "Sahne einrühren und mit Salz, Pfeffer und Muskat abschmecken."
+  ]
+},
+{
+  id: 66,
+  title: "Schwäbischer Kartoffelsalat mit Brühe",
+  category: "Salat",
+  ingredients: [
+    "1 kg festkochende Kartoffeln",
+    "1 kleine Zwiebel",
+    "250 ml Gemüsebrühe",
+    "3 EL Essig",
+    "3 EL Öl",
+    "1 TL Senf",
+    "Salz und Pfeffer",
+    "Schnittlauch"
+  ],
+  instructions: [
+    "Kartoffeln mit Schale kochen und etwas abkühlen lassen.",
+    "Kartoffeln pellen und in dünne Scheiben schneiden.",
+    "Zwiebel fein würfeln.",
+    "Gemüsebrühe erhitzen und mit Essig, Öl und Senf verrühren.",
+    "Zwiebel dazugeben und die Marinade über die Kartoffeln gießen.",
+    "Vorsichtig vermischen und ziehen lassen.",
+    "Mit Salz, Pfeffer und Schnittlauch abschmecken."
+  ]
+},
+{
+  id: 67,
+  title: "Eierkuchen mit Apfelstücken",
+  category: "Dessert",
+  ingredients: [
+    "200 g Mehl",
+    "300 ml Milch",
+    "3 Eier",
+    "2 Äpfel",
+    "1 EL Zucker",
+    "1 Päckchen Vanillezucker",
+    "1 Prise Salz",
+    "Öl zum Braten",
+    "Zimt zum Bestreuen"
+  ],
+  instructions: [
+    "Mehl, Milch, Eier, Zucker, Vanillezucker und Salz zu einem glatten Teig verrühren.",
+    "Äpfel schälen, entkernen und in kleine Stücke schneiden.",
+    "Apfelstücke unter den Teig heben.",
+    "Etwas Öl in einer Pfanne erhitzen.",
+    "Teig portionsweise hineingeben und die Eierkuchen von beiden Seiten goldbraun backen.",
+    "Mit Zimt bestreuen und servieren."
+  ]
+},
+{
+  id: 68,
+  title: "Schokoladenpudding",
+  category: "Dessert",
+  ingredients: [
+    "500 ml Milch",
+    "40 g Speisestärke",
+    "30 g Zucker",
+    "2 EL Kakaopulver",
+    "50 g Zartbitterschokolade",
+    "1 Prise Salz"
+  ],
+  instructions: [
+    "Etwa 100 ml Milch mit Speisestärke, Zucker und Kakaopulver glatt rühren.",
+    "Restliche Milch in einem Topf erhitzen.",
+    "Schokolade darin schmelzen lassen.",
+    "Stärkemischung unter ständigem Rühren dazugeben.",
+    "Kurz aufkochen lassen, bis der Pudding eindickt.",
+    "In Schälchen füllen und abkühlen lassen."
+  ]
+},
+{
+  id: 69,
+  title: "Apfelkuchen mit Streuseln",
+  category: "Kuchen",
+  ingredients: [
+    "300 g Mehl",
+    "150 g Zucker",
+    "150 g Butter",
+    "1 Ei",
+    "1 TL Backpulver",
+    "4 Äpfel",
+    "1 TL Zimt",
+    "100 g Mehl für die Streusel",
+    "70 g Butter für die Streusel",
+    "70 g Zucker für die Streusel"
+  ],
+  instructions: [
+    "Backofen auf 180 °C vorheizen.",
+    "300 g Mehl, 150 g Zucker, Butter, Ei und Backpulver zu einem Teig verkneten.",
+    "Teig in eine gefettete Springform drücken.",
+    "Äpfel schälen, entkernen und in Stücke schneiden.",
+    "Äpfel mit Zimt vermischen und auf dem Teig verteilen.",
+    "Für die Streusel 100 g Mehl, 70 g Butter und 70 g Zucker verkneten.",
+    "Streusel über die Äpfel geben.",
+    "Etwa 40 bis 45 Minuten backen und abkühlen lassen."
+  ]
+},
+{
+  id: 70,
+  title: "Marmorkuchen",
+  category: "Kuchen",
+  ingredients: [
+    "250 g weiche Butter",
+    "200 g Zucker",
+    "4 Eier",
+    "350 g Mehl",
+    "1 Päckchen Backpulver",
+    "150 ml Milch",
+    "2 EL Kakaopulver",
+    "1 Päckchen Vanillezucker"
+  ],
+  instructions: [
+    "Backofen auf 180 °C vorheizen.",
+    "Butter, Zucker und Vanillezucker cremig rühren.",
+    "Eier einzeln unterrühren.",
+    "Mehl und Backpulver mischen und abwechselnd mit der Milch unterrühren.",
+    "Etwa zwei Drittel des Teigs in eine gefettete Gugelhupfform geben.",
+    "Kakao unter den restlichen Teig rühren und darauf verteilen.",
+    "Mit einer Gabel spiralförmig durch den Teig ziehen.",
+    "Etwa 45 bis 55 Minuten backen und mit einem Holzstäbchen prüfen, ob der Kuchen durchgebacken ist.",
+    "Abkühlen lassen und aus der Form lösen."
+  ]
+}
+  ,
+{
+  id: 71,
+  title: "Gulasch mit Nudeln",
+  category: "Hauptgericht",
+  ingredients: [
+    "600 g Rindergulasch",
+    "2 Zwiebeln",
+    "1 Paprika",
+    "2 EL Tomatenmark",
+    "500 ml Gemüsebrühe",
+    "1 EL Öl",
+    "1 TL Paprikapulver",
+    "Salz und Pfeffer",
+    "300 g Nudeln"
+  ],
+  instructions: [
+    "Zwiebeln und Paprika klein schneiden.",
+    "Öl in einem Topf erhitzen und das Fleisch portionsweise anbraten.",
+    "Zwiebeln und Paprika dazugeben.",
+    "Tomatenmark und Paprikapulver einrühren.",
+    "Gemüsebrühe angießen und zugedeckt etwa 90 Minuten schmoren, bis das Fleisch zart und vollständig gar ist.",
+    "Nudeln nach Packungsanleitung kochen.",
+    "Gulasch abschmecken und mit Nudeln servieren."
+  ]
+},
+{
+  id: 72,
+  title: "Schupfnudeln mit Gemüse",
+  category: "Hauptgericht",
+  ingredients: [
+    "500 g Schupfnudeln",
+    "1 Zucchini",
+    "1 Paprika",
+    "150 g Champignons",
+    "1 Zwiebel",
+    "2 EL Öl",
+    "Salz und Pfeffer",
+    "1 TL Paprikapulver"
+  ],
+  instructions: [
+    "Gemüse waschen und klein schneiden.",
+    "Zwiebel würfeln.",
+    "Öl in einer großen Pfanne erhitzen.",
+    "Zwiebel und Gemüse anbraten, bis es weich ist.",
+    "Schupfnudeln dazugeben und goldbraun braten.",
+    "Mit Salz, Pfeffer und Paprikapulver würzen.",
+    "Warm servieren."
+  ]
+},
+{
+  id: 73,
+  title: "Rahmspinat mit Kartoffeln und Ei",
+  category: "Hauptgericht",
+  ingredients: [
+    "600 g Kartoffeln",
+    "500 g Blattspinat",
+    "150 ml Sahne",
+    "1 Zwiebel",
+    "1 EL Butter",
+    "4 Eier",
+    "Salz und Pfeffer",
+    "Muskat"
+  ],
+  instructions: [
+    "Kartoffeln schälen und in Salzwasser weich kochen.",
+    "Zwiebel klein schneiden und in Butter glasig dünsten.",
+    "Spinat dazugeben und zusammenfallen lassen.",
+    "Sahne einrühren und einige Minuten köcheln lassen.",
+    "Mit Salz, Pfeffer und Muskat abschmecken.",
+    "Eier in kochendem Wasser etwa 8 bis 10 Minuten hart kochen und anschließend abschrecken.",
+    "Eier pellen und mit Spinat und Kartoffeln servieren."
+  ]
+},
+{
+  id: 74,
+  title: "Linsensuppe mit Gemüse",
+  category: "Suppe und Eintopf",
+  ingredients: [
+    "250 g braune Linsen",
+    "2 Karotten",
+    "2 Kartoffeln",
+    "1 Stange Lauch",
+    "1 Zwiebel",
+    "1 l Gemüsebrühe",
+    "1 EL Öl",
+    "1 EL Essig",
+    "Salz und Pfeffer"
+  ],
+  instructions: [
+    "Linsen nach Packungsanleitung vorbereiten.",
+    "Karotten und Kartoffeln würfeln.",
+    "Lauch in Ringe und Zwiebel in kleine Würfel schneiden.",
+    "Zwiebel in Öl glasig dünsten.",
+    "Gemüse, Linsen und Gemüsebrühe dazugeben.",
+    "Je nach Linsensorte etwa 30 bis 40 Minuten köcheln lassen, bis alles weich ist.",
+    "Mit Essig, Salz und Pfeffer abschmecken."
+  ]
+},
+{
+  id: 75,
+  title: "Blumenkohlsuppe",
+  category: "Suppe und Eintopf",
+  ingredients: [
+    "1 Blumenkohl",
+    "2 Kartoffeln",
+    "1 Zwiebel",
+    "800 ml Gemüsebrühe",
+    "100 ml Sahne",
+    "1 EL Butter",
+    "Salz und Pfeffer",
+    "Muskat"
+  ],
+  instructions: [
+    "Blumenkohl waschen und in Röschen teilen.",
+    "Kartoffeln schälen und würfeln.",
+    "Zwiebel klein schneiden und in Butter glasig dünsten.",
+    "Blumenkohl, Kartoffeln und Gemüsebrühe dazugeben.",
+    "Etwa 20 Minuten köcheln lassen, bis das Gemüse weich ist.",
+    "Suppe pürieren und Sahne einrühren.",
+    "Mit Salz, Pfeffer und Muskat abschmecken."
+  ]
+},
+{
+  id: 76,
+  title: "Karottensalat mit Apfel",
+  category: "Salat",
+  ingredients: [
+    "4 Karotten",
+    "1 Apfel",
+    "2 EL Zitronensaft",
+    "1 EL Honig",
+    "2 EL Naturjoghurt"
+  ],
+  instructions: [
+    "Karotten schälen und fein raspeln.",
+    "Apfel waschen, entkernen und ebenfalls raspeln.",
+    "Zitronensaft, Honig und Joghurt verrühren.",
+    "Dressing mit Karotten und Apfel vermischen.",
+    "Kurz durchziehen lassen und servieren."
+  ]
+},
+{
+  id: 77,
+  title: "Rhabarberkompott",
+  category: "Dessert",
+  ingredients: [
+    "500 g Rhabarber",
+    "100 ml Wasser",
+    "80 g Zucker",
+    "1 Päckchen Vanillezucker",
+    "1 TL Zitronensaft"
+  ],
+  instructions: [
+    "Rhabarber waschen, Enden abschneiden und in Stücke schneiden.",
+    "Mit Wasser, Zucker und Vanillezucker in einen Topf geben.",
+    "Bei mittlerer Hitze etwa 10 bis 15 Minuten köcheln lassen, bis der Rhabarber weich ist.",
+    "Zitronensaft einrühren.",
+    "Abkühlen lassen und servieren."
+  ]
+},
+{
+  id: 78,
+  title: "Arme Ritter",
+  category: "Dessert",
+  ingredients: [
+    "6 Scheiben altbackenes Weißbrot",
+    "2 Eier",
+    "200 ml Milch",
+    "1 Päckchen Vanillezucker",
+    "1 TL Zucker",
+    "1 Prise Zimt",
+    "Butter zum Braten"
+  ],
+  instructions: [
+    "Eier, Milch, Vanillezucker und Zucker in einem tiefen Teller verquirlen.",
+    "Brotscheiben kurz in der Mischung wenden.",
+    "Butter in einer Pfanne erhitzen.",
+    "Brotscheiben von beiden Seiten goldbraun braten.",
+    "Mit Zimt bestreuen und warm servieren."
+  ]
+},
+{
+  id: 79,
+  title: "Käsekuchen ohne Boden",
+  category: "Kuchen",
+  ingredients: [
+    "750 g Magerquark",
+    "150 g Zucker",
+    "3 Eier",
+    "1 Päckchen Vanillepuddingpulver",
+    "100 ml Milch",
+    "100 g weiche Butter",
+    "1 TL Zitronenschale"
+  ],
+  instructions: [
+    "Backofen auf 170 °C vorheizen.",
+    "Quark, Zucker, Eier, Puddingpulver und Milch verrühren.",
+    "Butter und Zitronenschale unterrühren.",
+    "Eine Springform einfetten und die Masse hineingeben.",
+    "Etwa 55 bis 65 Minuten backen, bis die Mitte weitgehend fest ist.",
+    "Im ausgeschalteten Ofen bei leicht geöffneter Tür langsam abkühlen lassen.",
+    "Vor dem Anschneiden vollständig auskühlen lassen."
+  ]
+},
+{
+  id: 80,
+  title: "Pflaumenkuchen mit Hefeteig",
+  category: "Kuchen",
+  ingredients: [
+    "400 g Mehl",
+    "200 ml lauwarme Milch",
+    "1 Päckchen Trockenhefe",
+    "60 g Zucker",
+    "60 g weiche Butter",
+    "1 Ei",
+    "1 Prise Salz",
+    "700 g Pflaumen",
+    "1 TL Zimt"
+  ],
+  instructions: [
+    "Mehl, Trockenhefe, Zucker und Salz vermischen.",
+    "Milch, Butter und Ei dazugeben und zu einem glatten Teig verkneten.",
+    "Teig abgedeckt etwa 60 Minuten gehen lassen.",
+    "Pflaumen waschen, entsteinen und vierteln.",
+    "Teig auf einem Backblech verteilen.",
+    "Pflaumen darauflegen und mit Zimt bestreuen.",
+    "Noch einmal 15 Minuten gehen lassen.",
+    "Bei 180 °C etwa 30 bis 35 Minuten backen."
+  ]
+}
+  ,
+{
+  id: 81,
+  title: "Schweizer Wurstsalat",
+  category: "Salat",
+  ingredients: [
+    "300 g Lyoner",
+    "150 g Emmentaler",
+    "1 rote Zwiebel",
+    "4 Gewürzgurken",
+    "3 EL Essig",
+    "3 EL Öl",
+    "1 TL Senf",
+    "Salz und Pfeffer",
+    "Schnittlauch"
+  ],
+  instructions: [
+    "Wurst und Käse in feine Streifen schneiden.",
+    "Zwiebel in dünne Ringe schneiden.",
+    "Gewürzgurken klein schneiden.",
+    "Essig, Öl und Senf verrühren.",
+    "Alles miteinander vermischen.",
+    "Mit Salz, Pfeffer und Schnittlauch abschmecken.",
+    "Vor dem Servieren etwa 20 Minuten kühl stellen."
+  ]
+},
+{
+  id: 82,
+  title: "Bunter Reissalat",
+  category: "Salat",
+  ingredients: [
+    "250 g Reis",
+    "1 Paprika",
+    "150 g Mais",
+    "100 g Erbsen",
+    "150 g Naturjoghurt",
+    "2 EL Mayonnaise",
+    "1 TL Senf",
+    "Salz und Pfeffer"
+  ],
+  instructions: [
+    "Reis nach Packungsanleitung kochen und abkühlen lassen.",
+    "Paprika klein würfeln.",
+    "Erbsen garen und abkühlen lassen.",
+    "Joghurt, Mayonnaise und Senf verrühren.",
+    "Reis, Paprika, Mais und Erbsen dazugeben.",
+    "Alles vermischen und würzen.",
+    "Bis zum Servieren kühl stellen."
+  ]
+},
+{
+  id: 83,
+  title: "Maultaschen in der Brühe",
+  category: "Hauptgericht",
+  ingredients: [
+    "500 g Maultaschen",
+    "1 l Gemüsebrühe",
+    "1 Zwiebel",
+    "1 EL Butter",
+    "Schnittlauch",
+    "Pfeffer"
+  ],
+  instructions: [
+    "Gemüsebrühe in einem großen Topf erhitzen.",
+    "Maultaschen hineingeben und nach Packungsanleitung gar ziehen lassen.",
+    "Zwiebel in Ringe schneiden.",
+    "Butter in einer Pfanne schmelzen und Zwiebeln goldbraun braten.",
+    "Maultaschen mit Brühe in Schüsseln verteilen.",
+    "Zwiebeln und Schnittlauch darübergeben."
+  ]
+},
+{
+  id: 84,
+  title: "Schwarzwurzeln in heller Soße",
+  category: "Hauptgericht",
+  ingredients: [
+    "500 g Schwarzwurzeln",
+    "1 EL Zitronensaft",
+    "30 g Butter",
+    "30 g Mehl",
+    "300 ml Milch",
+    "200 ml Gemüsebrühe",
+    "Salz und Pfeffer",
+    "Muskat",
+    "1 EL gehackte Petersilie"
+  ],
+  instructions: [
+    "Schwarzwurzeln gründlich vorbereiten und in Stücke schneiden.",
+    "Mit Zitronensaft in Wasser geben, damit sie hell bleiben.",
+    "In leicht gesalzenem Wasser weich kochen und abgießen.",
+    "Butter in einem Topf schmelzen und Mehl einrühren.",
+    "Milch und Gemüsebrühe nach und nach unter Rühren dazugeben.",
+    "Soße cremig köcheln lassen und würzen.",
+    "Schwarzwurzeln unterheben und mit Petersilie servieren."
+  ]
+},
+{
+  id: 85,
+  title: "Erbsen-Möhren-Gemüse",
+  category: "Beilage",
+  ingredients: [
+    "300 g Erbsen",
+    "300 g Möhren",
+    "20 g Butter",
+    "100 ml Gemüsebrühe",
+    "1 TL Zucker",
+    "Salz und Pfeffer",
+    "1 EL gehackte Petersilie"
+  ],
+  instructions: [
+    "Möhren schälen und in Scheiben schneiden.",
+    "Butter in einem Topf schmelzen.",
+    "Möhren dazugeben und kurz anschwitzen.",
+    "Gemüsebrühe und Zucker hinzufügen.",
+    "Etwa 10 Minuten köcheln lassen.",
+    "Erbsen dazugeben und weitere 5 bis 8 Minuten garen.",
+    "Mit Salz, Pfeffer und Petersilie abschmecken."
+  ]
+},
+{
+  id: 86,
+  title: "Zwetschgenknödel",
+  category: "Dessert",
+  ingredients: [
+    "500 g gekochte Kartoffeln",
+    "150 g Mehl",
+    "1 Ei",
+    "1 Prise Salz",
+    "8 Zwetschgen",
+    "8 Würfelzucker",
+    "50 g Butter",
+    "80 g Semmelbrösel",
+    "2 EL Zucker",
+    "Zimt"
+  ],
+  instructions: [
+    "Kartoffeln fein zerstampfen und abkühlen lassen.",
+    "Mit Mehl, Ei und Salz zu einem Teig verkneten.",
+    "Zwetschgen waschen, entsteinen und jeweils mit einem Würfelzucker füllen.",
+    "Teig in acht Portionen teilen und die Zwetschgen damit umhüllen.",
+    "Knödel in leicht siedendem Wasser etwa 12 bis 15 Minuten gar ziehen lassen.",
+    "Butter in einer Pfanne schmelzen und Semmelbrösel darin goldbraun rösten.",
+    "Zucker und Zimt einrühren.",
+    "Knödel abtropfen lassen und in den Bröseln wenden."
+  ]
+},
+{
+  id: 87,
+  title: "Grießklößchen mit Vanillesoße",
+  category: "Dessert",
+  ingredients: [
+    "250 ml Milch",
+    "50 g Butter",
+    "80 g Weichweizengrieß",
+    "1 Ei",
+    "1 EL Zucker",
+    "1 Prise Salz",
+    "500 ml Vanillesoße"
+  ],
+  instructions: [
+    "Milch, Butter, Zucker und Salz in einem Topf erhitzen.",
+    "Grieß unter Rühren einrieseln lassen.",
+    "Unter Rühren eindicken lassen und etwas abkühlen lassen.",
+    "Ei unterrühren.",
+    "Mit zwei Löffeln kleine Klößchen formen.",
+    "In leicht siedendem Wasser etwa 8 bis 10 Minuten gar ziehen lassen.",
+    "Mit warmer Vanillesoße servieren."
+  ]
+},
+{
+  id: 88,
+  title: "Zitronenkuchen vom Blech",
+  category: "Kuchen",
+  ingredients: [
+    "300 g Mehl",
+    "200 g Zucker",
+    "200 g weiche Butter",
+    "4 Eier",
+    "1 Päckchen Backpulver",
+    "2 Zitronen",
+    "100 g Puderzucker",
+    "2 EL Zitronensaft"
+  ],
+  instructions: [
+    "Backofen auf 180 °C vorheizen.",
+    "Butter und Zucker cremig rühren.",
+    "Eier einzeln unterrühren.",
+    "Mehl und Backpulver mischen und unterheben.",
+    "Abrieb und Saft einer Zitrone dazugeben.",
+    "Teig auf einem Backblech verteilen.",
+    "Etwa 20 bis 25 Minuten backen und abkühlen lassen.",
+    "Puderzucker mit Zitronensaft verrühren und auf dem Kuchen verteilen."
+  ]
+},
+{
+  id: 89,
+  title: "Nusskuchen",
+  category: "Kuchen",
+  ingredients: [
+    "200 g gemahlene Haselnüsse",
+    "150 g Mehl",
+    "180 g Zucker",
+    "150 g Butter",
+    "3 Eier",
+    "1 Päckchen Backpulver",
+    "100 ml Milch",
+    "1 Päckchen Vanillezucker"
+  ],
+  instructions: [
+    "Backofen auf 180 °C vorheizen.",
+    "Butter, Zucker und Vanillezucker cremig rühren.",
+    "Eier einzeln unterrühren.",
+    "Mehl, Backpulver und Haselnüsse vermischen.",
+    "Trockene Zutaten abwechselnd mit der Milch unterrühren.",
+    "Teig in eine gefettete Kastenform geben.",
+    "Etwa 45 bis 50 Minuten backen.",
+    "Abkühlen lassen und aus der Form lösen."
+  ]
+},
+{
+  id: 90,
+  title: "Hefezopf",
+  category: "Gebäck",
+  ingredients: [
+    "500 g Mehl",
+    "250 ml lauwarme Milch",
+    "1 Päckchen Trockenhefe",
+    "70 g Zucker",
+    "80 g weiche Butter",
+    "1 Ei",
+    "1 Prise Salz",
+    "1 Eigelb zum Bestreichen",
+    "1 EL Milch zum Bestreichen"
+  ],
+  instructions: [
+    "Mehl, Trockenhefe, Zucker und Salz vermischen.",
+    "Milch, Butter und Ei dazugeben.",
+    "Alles zu einem glatten Teig verkneten.",
+    "Abgedeckt etwa 60 Minuten gehen lassen.",
+    "Teig in drei gleich große Stränge teilen.",
+    "Die Stränge zu einem Zopf flechten.",
+    "Weitere 20 Minuten gehen lassen.",
+    "Eigelb mit Milch verrühren und den Zopf damit bestreichen.",
+    "Bei 180 °C etwa 25 bis 30 Minuten goldbraun backen."
+  ]
+}
+  ,
+{
+  id: 91,
+  title: "Rinderhack-Lauch-Auflauf",
+  category: "Hauptgericht",
+  ingredients: [
+    "400 g Rinderhackfleisch",
+    "2 Stangen Lauch",
+    "500 g Kartoffeln",
+    "200 ml Sahne",
+    "150 g geriebener Käse",
+    "1 Zwiebel",
+    "Salz und Pfeffer",
+    "1 EL Öl"
+  ],
+  instructions: [
+    "Backofen auf 180 °C vorheizen.",
+    "Kartoffeln schälen, in Scheiben schneiden und kurz vorgaren.",
+    "Lauch waschen und in Ringe schneiden.",
+    "Zwiebel würfeln und mit dem Hackfleisch in Öl vollständig durchbraten.",
+    "Lauch dazugeben und einige Minuten mitgaren.",
+    "Kartoffeln und Hackfleisch-Lauch-Mischung in eine Auflaufform geben.",
+    "Sahne darüber verteilen und mit Käse bestreuen.",
+    "Etwa 30 Minuten backen, bis die Kartoffeln weich sind."
+  ]
+},
+{
+  id: 92,
+  title: "Gemüsefrikadellen",
+  category: "Hauptgericht",
+  ingredients: [
+    "2 Karotten",
+    "1 Zucchini",
+    "2 Kartoffeln",
+    "1 Ei",
+    "100 g Haferflocken",
+    "50 g geriebener Käse",
+    "Salz und Pfeffer",
+    "2 EL Öl"
+  ],
+  instructions: [
+    "Karotten, Zucchini und Kartoffeln raspeln.",
+    "Geraspeltes Gemüse gut ausdrücken.",
+    "Mit Ei, Haferflocken und Käse vermischen.",
+    "Mit Salz und Pfeffer würzen.",
+    "Aus der Masse kleine Frikadellen formen.",
+    "Öl in einer Pfanne erhitzen.",
+    "Frikadellen von beiden Seiten goldbraun braten, bis sie durchgegart sind."
+  ]
+},
+{
+  id: 93,
+  title: "Hähnchen mit Rahmsoße und Spätzle",
+  category: "Hauptgericht",
+  ingredients: [
+    "400 g Hähnchenbrust",
+    "400 g Spätzle",
+    "200 ml Sahne",
+    "150 ml Gemüsebrühe",
+    "1 Zwiebel",
+    "150 g Champignons",
+    "1 EL Öl",
+    "Salz und Pfeffer",
+    "Petersilie"
+  ],
+  instructions: [
+    "Spätzle nach Packungsanleitung zubereiten.",
+    "Hähnchenbrust in Streifen schneiden.",
+    "Zwiebel und Champignons klein schneiden.",
+    "Öl in einer Pfanne erhitzen und das Hähnchen vollständig durchbraten.",
+    "Zwiebel und Champignons dazugeben und anbraten.",
+    "Gemüsebrühe und Sahne angießen.",
+    "Einige Minuten köcheln lassen und würzen.",
+    "Mit Spätzle und Petersilie servieren."
+  ]
+},
+{
+  id: 94,
+  title: "Minestrone nach deutscher Hausmannsart",
+  category: "Suppe und Eintopf",
+  ingredients: [
+    "2 Karotten",
+    "2 Kartoffeln",
+    "1 Zucchini",
+    "150 g grüne Bohnen",
+    "100 g kleine Nudeln",
+    "1 Zwiebel",
+    "1 l Gemüsebrühe",
+    "200 g gehackte Tomaten",
+    "Salz und Pfeffer"
+  ],
+  instructions: [
+    "Gemüse waschen, schälen und klein schneiden.",
+    "Zwiebel würfeln und in einem großen Topf glasig dünsten.",
+    "Karotten, Kartoffeln und Bohnen dazugeben.",
+    "Gemüsebrühe und gehackte Tomaten angießen.",
+    "Etwa 15 Minuten köcheln lassen.",
+    "Zucchini und Nudeln dazugeben.",
+    "Weitere 8 bis 10 Minuten kochen, bis Gemüse und Nudeln gar sind.",
+    "Mit Salz und Pfeffer abschmecken."
+  ]
+},
+{
+  id: 95,
+  title: "Bohnensuppe mit Kartoffeln",
+  category: "Suppe und Eintopf",
+  ingredients: [
+    "400 g grüne Bohnen",
+    "400 g Kartoffeln",
+    "2 Karotten",
+    "1 Zwiebel",
+    "900 ml Gemüsebrühe",
+    "1 EL Öl",
+    "1 TL Bohnenkraut",
+    "Salz und Pfeffer"
+  ],
+  instructions: [
+    "Bohnen waschen, Enden abschneiden und in Stücke teilen.",
+    "Kartoffeln und Karotten schälen und würfeln.",
+    "Zwiebel klein schneiden und in Öl glasig dünsten.",
+    "Gemüse und Gemüsebrühe dazugeben.",
+    "Etwa 20 bis 25 Minuten kochen, bis die Bohnen vollständig gar und weich sind.",
+    "Mit Bohnenkraut, Salz und Pfeffer abschmecken."
+  ]
+},
+{
+  id: 96,
+  title: "Bayerischer Krautsalat",
+  category: "Salat",
+  ingredients: [
+    "500 g Weißkohl",
+    "1 kleine Zwiebel",
+    "3 EL Essig",
+    "2 EL Öl",
+    "1 TL Zucker",
+    "1 TL Kümmel",
+    "Salz und Pfeffer"
+  ],
+  instructions: [
+    "Weißkohl fein schneiden oder hobeln.",
+    "Zwiebel klein würfeln.",
+    "Essig, Öl, Zucker, Kümmel, Salz und Pfeffer verrühren.",
+    "Dressing über den Kohl geben.",
+    "Alles gründlich vermischen und etwas durchkneten.",
+    "Mindestens 30 Minuten ziehen lassen."
+  ]
+},
+{
+  id: 97,
+  title: "Grießauflauf mit Äpfeln",
+  category: "Dessert",
+  ingredients: [
+    "500 ml Milch",
+    "100 g Weichweizengrieß",
+    "2 Äpfel",
+    "2 Eier",
+    "50 g Zucker",
+    "1 Päckchen Vanillezucker",
+    "30 g Butter",
+    "1 Prise Salz",
+    "Butter für die Form"
+  ],
+  instructions: [
+    "Backofen auf 180 °C vorheizen.",
+    "Milch mit Zucker, Vanillezucker und Salz erhitzen.",
+    "Grieß einrühren und unter Rühren eindicken lassen.",
+    "Etwas abkühlen lassen.",
+    "Eier und Butter unterrühren.",
+    "Äpfel schälen, entkernen und in kleine Stücke schneiden.",
+    "Äpfel unter die Grießmasse heben.",
+    "In eine gefettete Auflaufform geben und etwa 30 bis 35 Minuten backen."
+  ]
+},
+{
+  id: 98,
+  title: "Schokoladenkuchen",
+  category: "Kuchen",
+  ingredients: [
+    "200 g Mehl",
+    "150 g Zucker",
+    "150 g Butter",
+    "3 Eier",
+    "100 g Zartbitterschokolade",
+    "2 EL Kakaopulver",
+    "1 Päckchen Backpulver",
+    "100 ml Milch"
+  ],
+  instructions: [
+    "Backofen auf 180 °C vorheizen.",
+    "Schokolade vorsichtig schmelzen und etwas abkühlen lassen.",
+    "Butter und Zucker cremig rühren.",
+    "Eier einzeln unterrühren.",
+    "Geschmolzene Schokolade dazugeben.",
+    "Mehl, Kakao und Backpulver vermischen.",
+    "Trockene Zutaten abwechselnd mit der Milch unterrühren.",
+    "Teig in eine gefettete Kuchenform geben.",
+    "Etwa 35 bis 40 Minuten backen und abkühlen lassen."
+  ]
+},
+{
+  id: 99,
+  title: "Berliner Luft Dessert",
+  category: "Dessert",
+  ingredients: [
+    "500 ml Milch",
+    "1 Päckchen Vanillepuddingpulver",
+    "40 g Zucker",
+    "200 ml Schlagsahne",
+    "1 Päckchen Vanillezucker",
+    "100 g Himbeeren"
+  ],
+  instructions: [
+    "Puddingpulver mit etwas Milch und Zucker glatt rühren.",
+    "Restliche Milch erhitzen.",
+    "Puddingmischung einrühren und kurz aufkochen lassen.",
+    "Pudding vollständig abkühlen lassen.",
+    "Sahne mit Vanillezucker steif schlagen.",
+    "Sahne vorsichtig unter den kalten Pudding heben.",
+    "In Dessertgläser füllen und mit Himbeeren garnieren.",
+    "Bis zum Servieren kühl stellen."
+  ]
+},
+{
+  id: 100,
+  title: "Apfel-Zimt-Muffins",
+  category: "Gebäck",
+  ingredients: [
+    "250 g Mehl",
+    "120 g Zucker",
+    "2 Äpfel",
+    "2 Eier",
+    "100 ml Milch",
+    "100 g Butter",
+    "1 Päckchen Backpulver",
+    "1 TL Zimt",
+    "1 Päckchen Vanillezucker"
+  ],
+  instructions: [
+    "Backofen auf 180 °C vorheizen und Muffinförmchen vorbereiten.",
+    "Äpfel schälen, entkernen und klein würfeln.",
+    "Butter, Zucker und Vanillezucker verrühren.",
+    "Eier und Milch dazugeben.",
+    "Mehl, Backpulver und Zimt vermischen und unterrühren.",
+    "Apfelstücke unterheben.",
+    "Teig auf die Muffinförmchen verteilen.",
+    "Etwa 20 bis 25 Minuten backen und abkühlen lassen."
+  ]
+}
 ];
 
 module.exports = germanRecipes;
