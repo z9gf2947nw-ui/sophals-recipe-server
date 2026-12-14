@@ -197,6 +197,79 @@ const germanRecipes = [
       "Mit Sahne und Schokoraspeln verzieren und kalt stellen."
     ]
   }
+
+  ,
+  {
+    id: 11,
+    title: "Maultaschen",
+    category: "Hauptgericht",
+    ingredients: ["500 g Maultaschen", "1 Zwiebel", "1 EL Butter", "1 Liter Gemüsebrühe", "Petersilie"],
+    instructions: ["Zwiebel klein schneiden.", "In Butter anbraten.", "Brühe erhitzen.", "Maultaschen darin nach Packungsanleitung garen.", "Mit Zwiebeln und Petersilie servieren."]
+  },
+  {
+    id: 12,
+    title: "Currywurst mit Pommes",
+    category: "Hauptgericht",
+    ingredients: ["4 Bratwürste", "400 g Kartoffeln", "200 ml passierte Tomaten", "2 EL Currypulver", "1 TL Paprikapulver"],
+    instructions: ["Kartoffeln in Pommes schneiden.", "Im Backofen knusprig backen.", "Tomatensoße mit Gewürzen erwärmen.", "Würste braten.", "Mit Soße und Currypulver servieren."]
+  },
+  {
+    id: 13,
+    title: "Königsberger Klopse",
+    category: "Hauptgericht",
+    ingredients: ["500 g Hackfleisch", "1 Ei", "1 altbackenes Brötchen", "500 ml Gemüsebrühe", "2 EL Kapern", "100 ml Sahne"],
+    instructions: ["Brötchen einweichen.", "Mit Hackfleisch und Ei vermengen.", "Klopse formen.", "In Brühe gar ziehen lassen.", "Aus Brühe, Sahne und Kapern eine Soße zubereiten."]
+  },
+  {
+    id: 14,
+    title: "Grünkohl mit Kartoffeln",
+    category: "Hauptgericht",
+    ingredients: ["500 g Grünkohl", "500 g Kartoffeln", "1 Zwiebel", "250 ml Gemüsebrühe", "Salz und Pfeffer"],
+    instructions: ["Zwiebel würfeln und anbraten.", "Grünkohl hinzufügen.", "Brühe angießen.", "Kartoffeln separat kochen.", "Grünkohl weich garen und mit Kartoffeln servieren."]
+  },
+  {
+    id: 15,
+    title: "Bayerischer Wurstsalat",
+    category: "Salat",
+    ingredients: ["300 g Lyoner", "1 rote Zwiebel", "3 Gewürzgurken", "3 EL Essig", "3 EL Öl", "Pfeffer"],
+    instructions: ["Wurst in Streifen schneiden.", "Zwiebel und Gurken schneiden.", "Essig und Öl verrühren.", "Alles vermischen.", "Durchziehen lassen."]
+  },
+  {
+    id: 16,
+    title: "Reibekuchen",
+    category: "Hauptgericht",
+    ingredients: ["800 g Kartoffeln", "1 Zwiebel", "2 Eier", "3 EL Mehl", "Salz", "Öl"],
+    instructions: ["Kartoffeln und Zwiebel reiben.", "Flüssigkeit ausdrücken.", "Eier und Mehl unterrühren.", "Kleine Fladen formen.", "In Öl goldbraun braten."]
+  },
+  {
+    id: 17,
+    title: "Erbsensuppe",
+    category: "Suppe und Eintopf",
+    ingredients: ["250 g Schälerbsen", "2 Kartoffeln", "2 Möhren", "1 Zwiebel", "1 Liter Gemüsebrühe"],
+    instructions: ["Gemüse würfeln.", "Zwiebel anbraten.", "Erbsen und Brühe hinzufügen.", "Köcheln lassen, bis die Erbsen weich sind.", "Gemüse hinzufügen und fertig garen."]
+  },
+  {
+    id: 18,
+    title: "Dampfnudeln",
+    category: "Dessert",
+    ingredients: ["500 g Mehl", "250 ml Milch", "1 Päckchen Trockenhefe", "50 g Zucker", "50 g Butter"],
+    instructions: ["Hefe mit lauwarmer Milch und Zucker verrühren.", "Mehl hinzufügen und Teig kneten.", "Teig gehen lassen.", "Dampfnudeln formen.", "In einem Topf mit Milch und Butter zugedeckt garen."]
+  },
+  {
+    id: 19,
+    title: "Frankfurter Grüne Soße",
+    category: "Beilage",
+    ingredients: ["200 g Kräutermischung für Grüne Soße", "200 g Schmand", "150 g Joghurt", "2 Eier", "Zitronensaft"],
+    instructions: ["Eier hart kochen.", "Kräuter fein hacken.", "Schmand und Joghurt verrühren.", "Kräuter unterheben.", "Mit Zitronensaft abschmecken und mit Eiern servieren."]
+  },
+  {
+    id: 20,
+    title: "Milchreis mit Zimt und Zucker",
+    category: "Dessert",
+    ingredients: ["200 g Milchreis", "1 Liter Milch", "2 EL Zucker", "1 Prise Salz", "Zimt"],
+    instructions: ["Milch mit Salz erhitzen.", "Reis einrühren.", "Bei niedriger Hitze unter Rühren garen.", "Zucker hinzufügen.", "Mit Zimt servieren."]
+  }
+
 ];
 
 module.exports = germanRecipes;
