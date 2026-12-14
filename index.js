@@ -10,6 +10,7 @@ app.get("/", (req, res) => {
   res.send("Sophals Food Tracker läuft! ♡");
 });
 
+
 // Rezeptsuche
 app.get("/recipes", async (req, res) => {
   try {
@@ -28,10 +29,17 @@ app.get("/recipes", async (req, res) => {
       });
     }
 
-    const response = await fetch(
-      `https://api.spoonacular.com/recipes/complexSearch?query=${encodeURIComponent(query)}&number=10&addRecipeNutrition=true&language=de&apiKey=${apiKey}
-    );
+    const url =
+      `https://api.spoonacular.com/recipes/complexSearch?` +
+      `query=${encodeURIComponent(query)}` +
+      `&number=10` +
+      `&addRecipeInformation=true` +
+      `&instructionsRequired=true` +
+      `&sort=popularity` +
+      `&sortDirection=desc` +
+      `&apiKey=${apiKey}`;
 
+    const response = await fetch(url);
     const data = await response.json();
 
     if (!response.ok) {
@@ -40,7 +48,15 @@ app.get("/recipes", async (req, res) => {
       });
     }
 
-    res.json(data);
+    const results = (data.results || []).map(recipe => ({
+      id: recipe.id,
+      title: recipe.title,
+      image: recipe.image,
+      sourceUrl: recipe.sourceUrl
+    }));
+
+    res.json({ results });
+
   } catch (error) {
     res.status(500).json({
       error: "Serverfehler."
