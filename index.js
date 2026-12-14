@@ -29,7 +29,7 @@ app.get("/recipes", async (req, res) => {
     }
 
     const response = await fetch(
-      `https://api.spoonacular.com/recipes/complexSearch?query=${encodeURIComponent(query)}&number=10&addRecipeNutrition=true&apiKey=${apiKey}`
+      `https://api.spoonacular.com/recipes/complexSearch?query=${encodeURIComponent(query)}&number=10&addRecipeNutrition=true&language=de&apiKey=${apiKey}
     );
 
     const data = await response.json();
