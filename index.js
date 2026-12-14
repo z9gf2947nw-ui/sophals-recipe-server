@@ -10,17 +10,17 @@ app.get("/", (req, res) => {
   res.send("Sophals Food Tracker läuft! ♡");
 });
 
+// Rezeptsuche
 app.get("/recipes", async (req, res) => {
   try {
     const query = req.query.query;
+    const apiKey = process.env.SPOONACULAR_API_KEY;
 
     if (!query) {
       return res.status(400).json({
         error: "Bitte einen Suchbegriff eingeben."
       });
     }
-
-    const apiKey = process.env.SPOONACULAR_API_KEY;
 
     if (!apiKey) {
       return res.status(500).json({
@@ -48,6 +48,7 @@ app.get("/recipes", async (req, res) => {
   }
 });
 
+// Rezeptdetails
 app.get("/recipe/:id", async (req, res) => {
   try {
     const apiKey = process.env.SPOONACULAR_API_KEY;
@@ -76,7 +77,8 @@ app.get("/recipe/:id", async (req, res) => {
       error: "Serverfehler."
     });
   }
-});^
+});
+
 const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, "0.0.0.0", () => {
